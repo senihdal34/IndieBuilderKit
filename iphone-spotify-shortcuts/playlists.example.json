@@ -1,0 +1,13 @@
+{
+  "_comment": "Spotify playlist URL'lerini buraya yapıştır. Linkleri Spotify > playlist > ... > Share > Copy Link ile al. Bu dosyayı 'playlists.json' olarak kopyalayıp gerçek linkleri yaz (playlists.json .gitignore'da olduğu için commit edilmez).",
+  "italian":    "SPOTIFY_ITALIAN_PLAYLIST_URL",
+  "cuban":      "SPOTIFY_CUBAN_PLAYLIST_URL",
+  "depressive": "SPOTIFY_DEPRESSIVE_PLAYLIST_URL",
+  "bmw":        "SPOTIFY_BMW_PLAYLIST_URL",
+
+  "_format_examples": {
+    "https_format": "https://open.spotify.com/playlist/37i9dQZF1DXbITWG1ZJKYt",
+    "uri_format":   "spotify:playlist:37i9dQZF1DXbITWG1ZJKYt",
+    "note": "iPhone Shortcuts > Open URL aksiyonu her iki formatı da kabul eder. https:// formatı daha güvenilir."
+  }
+}
